@@ -14,3 +14,26 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+# 💰 Expense Tracker Dashboard
+
+A modern expense tracking web app built using React.
+
+## 🚀 Features
+- Add & delete expenses
+- Expense summary dashboard
+- Pie chart visualization
+- Data persistence using localStorage
+- Responsive UI
+
+## 🛠 Tech Stack
+- React.js
+- Chart.js
+- CSS
+
+## 📦 Installation
+
+```bash
+npm install
+npm start
